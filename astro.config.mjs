@@ -62,11 +62,15 @@ export default defineConfig({
 				},
 				{
 					label: 'Info',
-					autogenerate: { directory: 'wiki/info' }
+					items: [
+						{ slug: 'wiki/info/privacy-policy' },
+						{ slug: 'wiki/info/bloxstrap-and-bans' },
+						{ slug: 'wiki/info/translations' },
+						{ slug: 'wiki/info/using-roblox-icons-for-shortcuts' },
+					]
 				},
 				{
 					label: 'Help',
-					// autogenerate: { directory: 'wiki/help' },
 					items: [
 						{ slug: 'wiki/help/bloxstrap-isnt-working' },
 						{ slug: 'wiki/help/roblox-crashes-or-does-not-launch' },
@@ -78,7 +82,10 @@ export default defineConfig({
 				},
 				{
 					label: 'Developers',
-					autogenerate: { directory: 'wiki/developers' }
+					items: [
+						{ slug: 'wiki/developers/bloxstraprpc' },
+						{ slug: 'wiki/developers/building-from-source' },
+					]
 				},
 				{
 					label: 'Download',
