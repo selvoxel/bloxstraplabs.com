@@ -13,6 +13,6 @@
     "@fontsource-variable/montserrat": "^5.2.6",
     "@tailwindcss/vite": "^4.1.12",
     "astro": "^5.13.2",
-    "tailwindcss": "^4.1.12"
+    "tailwindcss": "^4.3.4"
   }
 }
