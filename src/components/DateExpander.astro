@@ -1,0 +1,12 @@
+---
+const { date: date, ...rest } = Astro.props;
+
+const dateObj = new Date(date);
+const dateStrFull = dateObj.toString();
+const dateStrShort = dateObj.toLocaleString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+
+if (!rest['class']) 
+    rest['class'] = "font-medium";
+---
+
+<span {...rest} title={dateStrFull}>{dateStrShort}</span>

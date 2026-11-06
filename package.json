@@ -8,6 +8,7 @@
     "prebuild": "node src/prebuild/versions.js"
   },
   "dependencies": {
+    "@astrojs/rss": "^4.0.19",
     "@astrojs/starlight": "^0.42.9",
     "@fontsource-variable/montserrat": "^5.2.6",
     "@mashehu/astropub-md": "^3.0.0",

@@ -1,0 +1,28 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from "../../layouts/Layout.astro";
+import { Image } from 'astro:assets';
+import DateExpander from "@components/DateExpander.astro";
+
+export async function getStaticPaths() {
+  const posts = await getCollection('newsletter');
+  return posts.map(post => ({
+    params: { id: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+
+<Layout title={post.data.title} classes="max-w-3xl mx-auto">
+  <!-- TODO: overlay text on image  -->
+  <h1 class="heading">{post.data.title}</h1>
+  <p class="mb-4">Published <DateExpander date={post.data.pubDate} /> by {post.data.author}</p>
+  <Image src={post.data.cover} alt={post.data.coverAlt} class="rounded-lg aspect-16/9 object-cover mb-4" />
+  <div class="mdblock">
+    <Content />
+  </div>
+</Layout>

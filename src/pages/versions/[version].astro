@@ -1,5 +1,6 @@
 ---
 import { Markdown } from '@mashehu/astropub-md';
+import DateExpander from '@components/DateExpander.astro';
 import Layout from "../../layouts/Layout.astro";
 import data from '../../data/generated/versions.json';
 
@@ -14,13 +15,11 @@ export function getStaticPaths() {
 
 const { version } = Astro.params;
 const { name, body, url, published_at, assets } = Astro.props;
-const published_date = new Date(published_at);
-const published_date_str = published_date.toLocaleString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 const title = `${name} — Release notes`
 ---
 
 <Layout title={title} heading=true>
-    <p class="mb-6">Published <span class="font-medium" title={published_date.toString()}>{published_date_str}</span> &bull; <a class="bs-link" href={url}>View on Github</a></p>
+    <p class="mb-6">Published <DateExpander date={published_at} /> &bull; <a class="bs-link" href={url}>View on Github</a></p>
     <div class="mdblock">
         <Markdown of={body} />
     </div>
