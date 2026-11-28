@@ -12,7 +12,7 @@ They are politely asking us to change our brand to remove this infringement, and
 
 # What does this mean for me?
 
-Nothing, really. Our name and look is just different now, and we want you to be aware of that.
+Nothing, really. Our name and look is just different now, and we want you to be aware of that. In the next few days, we'll be releasing v2.12.0 which will feature these new changes in the app.
 
 # What's changing?
 
