@@ -11,7 +11,7 @@ export const collections = {
     schema: docsSchema({
       extend: z.object({
         banner: z.object({ content: z.string() }).default({
-          content: '<a href="/newsletter/2026-11-05-bloxstrap-is-now-corestrap">As of November 28th, Bloxstrap is now Corestrap, and has moved from bloxstraplabs.com to corestrap.app.</a>',
+          content: '<a href="/newsletter/2026-11-28-bloxstrap-is-now-corestrap">As of November 28th, Bloxstrap is now Corestrap, and has moved from bloxstraplabs.com to corestrap.app.</a>',
         }),
       }),
     })
