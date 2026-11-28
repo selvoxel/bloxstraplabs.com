@@ -23,14 +23,14 @@ export default defineConfig({
 				replacesTitle: true
 			},
 			head: [
-				{
-					tag: 'script',
-					attrs: {
-						async: true,
-						src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1646308239542585',
-						crossorigin: 'anonymous'
-					}
-				}
+				// {
+				// 	tag: 'script',
+				// 	attrs: {
+				// 		async: true,
+				// 		src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1646308239542585',
+				// 		crossorigin: 'anonymous'
+				// 	}
+				// }
 			],
 			customCss: ['./src/styles/starlight-custom.css'],
 			components: {
