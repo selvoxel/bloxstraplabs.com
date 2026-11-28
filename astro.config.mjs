@@ -10,11 +10,11 @@ export default defineConfig({
     plugins: [tailwindcss()]
   },
 
-  site: 'https://bloxstraplabs.com',
+  site: 'https://corestrap.app',
 
   integrations: [
 		starlight({
-			title: 'Bloxstrap',
+			title: 'Corestrap',
 			favicon: '/favicon.ico',
 			disable404Route: true,
 			logo: {
@@ -38,14 +38,14 @@ export default defineConfig({
       		},
 			social: [
 				{ icon: 'discord', label: 'Discord', href: '/discord' },
-				{ icon: 'github', label: 'GitHub', href: 'https://github.com/bloxstraplabs/bloxstrap' },
+				{ icon: 'github', label: 'GitHub', href: 'https://github.com/selvoxel/corestrap' },
 			],
 			editLink: {
-				baseUrl: 'https://github.com/bloxstraplabs/bloxstraplabs.com/edit/main/',
+				baseUrl: 'https://github.com/selvoxel/corestrap.app/edit/main/',
 			},
 			sidebar: [
 				{ label: 'Welcome', link: 'wiki/' },
-				{ label: 'What is Bloxstrap?', link: 'wiki/about' },
+				{ label: 'What is Corestrap?', link: 'wiki/about' },
 				{ label: 'Frequently asked questions', link: 'wiki/faq' },
 				{
 					label: 'Features',
@@ -64,7 +64,7 @@ export default defineConfig({
 					label: 'Info',
 					items: [
 						{ slug: 'wiki/info/privacy-policy' },
-						{ slug: 'wiki/info/bloxstrap-and-bans' },
+						{ slug: 'wiki/info/corestrap-and-bans' },
 						{ slug: 'wiki/info/translations' },
 						{ slug: 'wiki/info/using-roblox-icons-for-shortcuts' },
 					]
@@ -72,12 +72,12 @@ export default defineConfig({
 				{
 					label: 'Help',
 					items: [
-						{ slug: 'wiki/help/bloxstrap-isnt-working' },
+						{ slug: 'wiki/help/corestrap-isnt-working' },
 						{ slug: 'wiki/help/roblox-crashes-or-does-not-launch' },
 						{ slug: 'wiki/help/discord-rich-presence-not-working' },
-						// { slug: 'wiki/help/bloxstrap-cannot-download-roblox' },
-						{ slug: 'wiki/help/change-where-bloxstrap-is-installed' },
-						{ slug: 'wiki/help/uninstalling-bloxstrap' },
+						// { slug: 'wiki/help/corestrap-cannot-download-roblox' },
+						{ slug: 'wiki/help/change-where-corestrap-is-installed' },
+						{ slug: 'wiki/help/uninstalling-corestrap' },
 					]
 				},
 				{

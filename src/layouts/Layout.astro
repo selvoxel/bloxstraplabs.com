@@ -9,12 +9,12 @@ import FooterAds from '@components/FooterAds.astro';
 const { title, classes, heading } = Astro.props;
 const year = new Date().getFullYear();
 
-let renderedTitle = 'Bloxstrap';
+let renderedTitle = 'Corestrap';
 let mainClasses = 'flex-1 my-12';
-let description = 'Bloxstrap is an alternative launcher for Roblox that provides additional useful features and functions.';
+let description = 'Corestrap is an alternative launcher for Roblox that provides additional useful features and functions.';
 
 if (title)
-    renderedTitle = `${title} | Bloxstrap`;
+    renderedTitle = `${title} | Corestrap`;
 
 if (classes)
     mainClasses += ' '  + classes;
@@ -26,7 +26,7 @@ if (classes)
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="description" content={description} />
-        <meta name="author" content="Bloxstrap" />
+        <meta name="author" content="Corestrap" />
         <meta name="theme-color" content="#5e07c2" />
 		<title>{renderedTitle}</title>
         <link rel="canonical" href={Astro.url.href} />
@@ -41,28 +41,33 @@ if (classes)
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1646308239542585"
              crossorigin="anonymous"></script>
 	</head>
-	<body class="flex flex-col min-h-screen bg-neutral-900 text-white font-display mx-auto max-w-7xl p-8">
-        <nav>
-            <div class="rounded-xl flex flex-col items-center justify-between gap-y-4 sm:flex-row">
-                <a href="/">
-                    <Image src={Logo} alt="Bloxstrap Logo" class="max-w-40" />
-                </a>
-                <div class="flex gap-x-6 pr-2">
-                    <a class="font-medium text-lg text-gray-300 hover:text-white transition duration-300" href="/newsletter/">News</a>
-                    <a class="font-medium text-lg text-gray-300 hover:text-white transition duration-300" href="/wiki/">Wiki</a>
-                    <a class="font-medium text-lg text-gray-300 hover:text-white transition duration-300" href="/wiki/faq/">FAQ</a>
-                    <a class="font-medium text-lg text-gray-300 hover:text-white transition duration-300" href="/discord">Discord</a>
-                    <a class="font-medium text-lg text-gray-300 hover:text-white transition duration-300" href="https://github.com/bloxstraplabs/bloxstrap">GitHub</a>
+	<body class="bg-neutral-900 text-white font-display min-h-screen">
+        <div class="text-center bg-yellow-400 text-black p-4">
+            <p><a href="/newsletter/2026-11-05-bloxstrap-is-now-corestrap" class="underline font-medium text-lg">As of November 28th, Bloxstrap is now Corestrap, and has moved from bloxstraplabs.com to corestrap.app.</a></p>
+        </div>
+        <div class="flex flex-col mx-auto max-w-7xl p-8">
+            <nav>
+                <div class="rounded-xl flex flex-col items-center justify-between gap-y-4 sm:flex-row">
+                    <a href="/">
+                        <Image src={Logo} alt="Corestrap Logo" class="max-w-40" />
+                    </a>
+                    <div class="flex gap-x-6 pr-2">
+                        <a class="font-medium text-lg text-gray-300 hover:text-white transition duration-300" href="/newsletter/">News</a>
+                        <a class="font-medium text-lg text-gray-300 hover:text-white transition duration-300" href="/wiki/">Wiki</a>
+                        <a class="font-medium text-lg text-gray-300 hover:text-white transition duration-300" href="/wiki/faq/">FAQ</a>
+                        <a class="font-medium text-lg text-gray-300 hover:text-white transition duration-300" href="/discord">Discord</a>
+                        <a class="font-medium text-lg text-gray-300 hover:text-white transition duration-300" href="https://github.com/selvoxel/corestrap">GitHub</a>
+                    </div>
                 </div>
-            </div>
-        </nav>
-        <main class={mainClasses}>
-            {heading && <h1 class="heading">{title}</h1>}
-			<slot />
-            <FooterAds class="mt-12" />
-        </main>
-        <footer class="text-center">
-            <p>&copy; {year} Bloxstrap developers and contributors. Bloxstrap is not affiliated with Roblox in any way.</p>
-        </footer>
+            </nav>
+            <main class={mainClasses}>
+                {heading && <h1 class="heading">{title}</h1>}
+                <slot />
+                <FooterAds class="mt-12" />
+            </main>
+            <footer class="text-center">
+                <p>&copy; {year} Selvoxel Software. This is a community project and we are not affiliated with Roblox in any way.</p>
+            </footer>
+        </div>
     </body>
 </html>

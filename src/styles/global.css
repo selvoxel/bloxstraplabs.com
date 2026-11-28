@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+
 @theme {
     --font-display: 'Montserrat Variable', sans-serif;
 }
@@ -23,15 +24,19 @@
         }
 
         h1 {
-            @apply text-4xl font-medium mb-4;
+            @apply text-4xl font-medium pt-2 mb-2;
         }
 
         h2 {
-            @apply text-3xl font-medium mb-2;
+            @apply text-3xl font-medium pt-2 mb-2;
         }
 
         ul {
             @apply list-disc px-6 mb-3;
+        }
+
+        hr {
+            @apply text-neutral-600 mb-4;
         }
     }
 

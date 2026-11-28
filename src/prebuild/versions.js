@@ -1,6 +1,6 @@
 import fs from 'fs';
 
-const url = "https://api.github.com/repos/bloxstraplabs/bloxstrap/releases?per_page=100";
+const url = "https://api.github.com/repos/selvoxel/corestrap/releases?per_page=100";
 const headers = {
   "Accept": "application/vnd.github+json",
   // "Authorization": "Bearer <YOUR-TOKEN>",
