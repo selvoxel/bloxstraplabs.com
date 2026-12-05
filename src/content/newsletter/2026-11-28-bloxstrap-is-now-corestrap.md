@@ -6,20 +6,20 @@ author: pizzaboxer
 pubDate: "11-28-2026"
 ---
 
-On October 21st 2026, we received a letter from a law firm representing the interests of Roblox Corporation complaining about us infringing on Roblox's trademarks with regards to our name and our logo (our brand).
+On October 21st 2026, we received a letter from a law firm representing the interests of Roblox Corporation complaining about us infringing on Roblox's trademarks with regards to our name and our logo (our brand). They are asking us to change our brand to remove this infringement, and we're choosing to comply with their request.
 
-They are politely asking us to change our brand to remove this infringement, and we're choosing to comply with their request.
+[Corestrap v2.12.0](/versions/2.12.0) is the first version to feature these new changes in the app released on December 5th 2026, following [Bloxstrap v2.11.4](/versions/2.11.4).
 
 # What does this mean for me?
 
-Nothing, really. Our name and look is just different now, and we want you to be aware of that. In the next few days, we'll be releasing v2.12.0 which will feature these new changes in the app.
+Nothing, really. Our name and look is just different now, and we want you to be aware of that. 
 
 # What's changing?
 
 Specifically, here's what's changing:
 
 - Bloxstrap -> Corestrap
-- Bloxstrap Labs -> Selvoxel Software ("Selvoxel" for short)
+- Bloxstrap Labs -> Selvoxel Software ("Selvoxel" for short &em; we anticipate this may develop into a bigger thing in the future)
 - bloxstraplabs.com -> corestrap.app
 - [github.com/bloxstraplabs/bloxstrap](https://github.com/bloxstraplabs/bloxstrap) -> [github.com/selvoxel/corestrap](https://github.com/selvoxel/corestrap)
 - The logo as shown above (logo may be temporary, we're not sure yet)
@@ -32,7 +32,7 @@ By the switchover date, old versions of Bloxstrap will no longer be available fo
 
 BloxstrapRPC is currently staying the same as it is and shouldn't need updating.
 
-Roblox Corporation will assume ownership of the bloxstraplabs.com domain by the switchover date. So if you're using the bloxstraplabs.com domain in anywhere important, please update it! Right now it redirects here to corestrap.app, but it likely won't continue to afterwards.
+Roblox Corporation will assume ownership of the bloxstraplabs.com domain by the switchover date. So if you're using the bloxstraplabs.com domain in anywhere important, please update it! Right now it redirects here to corestrap.app, but it likely won't continue to soon.
 
 # Where have we been?
 
