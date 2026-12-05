@@ -9,12 +9,13 @@ import FooterAds from '@components/FooterAds.astro';
 const { title, classes, heading } = Astro.props;
 const year = new Date().getFullYear();
 
-let renderedTitle = 'Corestrap';
+let baseTitle = 'Corestrap (formerly Bloxstrap)';
+let renderedTitle = baseTitle;
 let mainClasses = 'flex-1 my-12';
 let description = 'Corestrap is an alternative launcher for Roblox that provides additional useful features and functions.';
 
 if (title)
-    renderedTitle = `${title} | Corestrap`;
+    renderedTitle = `${title} | ${baseTitle}`;
 
 if (classes)
     mainClasses += ' '  + classes;
@@ -26,7 +27,7 @@ if (classes)
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="description" content={description} />
-        <meta name="author" content="Corestrap" />
+        <meta name="author" content={baseTitle} />
         <meta name="theme-color" content="#5e07c2" />
 		<title>{renderedTitle}</title>
         <link rel="canonical" href={Astro.url.href} />
