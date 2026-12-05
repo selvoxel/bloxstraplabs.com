@@ -19,7 +19,7 @@ Nothing, really. Our name and look is just different now, and we want you to be 
 Specifically, here's what's changing:
 
 - Bloxstrap -> Corestrap
-- Bloxstrap Labs -> Selvoxel Software ("Selvoxel" for short &em; we anticipate this may develop into a bigger thing in the future)
+- Bloxstrap Labs -> Selvoxel Software ("Selvoxel" for short &mdash; we anticipate this may develop into a bigger thing in the future, maybe)
 - bloxstraplabs.com -> corestrap.app
 - [github.com/bloxstraplabs/bloxstrap](https://github.com/bloxstraplabs/bloxstrap) -> [github.com/selvoxel/corestrap](https://github.com/selvoxel/corestrap)
 - The logo as shown above (logo may be temporary, we're not sure yet)
