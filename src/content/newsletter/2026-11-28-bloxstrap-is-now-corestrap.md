@@ -6,7 +6,7 @@ author: pizzaboxer
 pubDate: "11-28-2026"
 ---
 
-On October 21st 2026, we received a letter from a Glaw firm representing the interests of Roblox Corporation complaining about us infringing on Roblox's trademarks with regards to our name and our logo (our brand). They are asking us to change our brand to remove this infringement, and we're choosing to comply with their request.
+On October 21st 2026, we received a letter from a law firm representing the interests of Roblox Corporation complaining about us infringing on Roblox's trademarks with regards to our name and our logo (our brand). They are asking us to change our brand to remove this infringement, and we're choosing to comply with their request.
 
 [Corestrap v2.12.0](/versions/2.12.0) is the first version to feature these new changes in the app released on December 5th 2026, following [Bloxstrap v2.11.4](/versions/2.11.4).
 
