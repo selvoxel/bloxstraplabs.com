@@ -35,6 +35,14 @@
             @apply list-disc px-6 mb-3;
         }
 
+        ol {
+            @apply list-decimal px-6 mb-3;
+        }
+
+        li {
+            @apply mb-2;
+        }
+
         hr {
             @apply text-neutral-600 mb-4;
         }

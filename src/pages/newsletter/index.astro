@@ -4,11 +4,12 @@ import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import { renderDate } from "../../util/date";
 
-const posts = await getCollection('newsletter');
+let posts = await getCollection('newsletter');
+posts.reverse();
 ---
 
 <Layout title="News" heading=true>
-    <div class="grid md:grid-cols-3 xl:grid-cols-4">
+    <div class="grid md:grid-cols-3 xl:grid-cols-4 gap-4">
         {posts.map(post => (
             <a href={`/newsletter/${post.id}`} class="hover:text-gray-300 transition duration-300">
                 <Image src={post.data.cover} alt={post.data.coverAlt} class="rounded-lg aspect-16/9 object-cover mb-2" />

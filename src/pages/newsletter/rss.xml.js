@@ -2,7 +2,8 @@ import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
 
 export async function GET(context) {
-  const news = await getCollection("newsletter");
+  let news = await getCollection("newsletter");
+  news = news.reverse();
   return rss({
     title: 'Corestrap Newsletter',
     description: 'News for Corestrap',
